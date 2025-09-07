@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+header .logo img {
+  height: 30px;
+}
+
+header .search-bar {
+  display: flex;
+  flex: 1;
+  max-width: 600px;
+  margin: 0 20px;
+}
+
+header .search-bar input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-right: none;
+}
+
+header .search-bar button {
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+  padding: 8px;
+  cursor: pointer;
+}
+
+header .search-bar .mic {
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+header .user-actions img {
+  height: 24px;
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+}
+
+aside {
+  width: 200px;
+  background: white;
+  border-right: 1px solid #ddd;
+  padding: 15px 0;
+  height: calc(100vh - 60px);
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+aside li img {
+  height: 20px;
+  margin-right: 10px;
+}
+
+aside li:hover {
+  background: #f0f0f0;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  flex: 1;
+}
+
+.video-card {
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-card h3 {
+  font-size: 16px;
+  margin: 10px;
+}
+
+.video-card p {
+  font-size: 14px;
+  color: #555;
+  margin: 0 10px 10px;
+}
